@@ -1,5 +1,5 @@
 # 🔐 ENCRYPOWER - Herramienta de Cifrado
-**Creador: anonimous*
+**Creador: prueba-ducativa*
 
 ## 📦 Instalación Rápida
 
