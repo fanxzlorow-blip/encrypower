@@ -1,5 +1,5 @@
 # 🔐 ENCRYPOWER - Herramienta de Cifrado
-**Creador: Kleyber**
+**Creador: anonimous*
 
 ## 📦 Instalación Rápida
 
